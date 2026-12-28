@@ -1,6 +1,7 @@
 {
   "id": "docsentinel",
   "name": "DocSentinel",
+  "type": "tool",
   "version": "1.0.0",
   "description": "Track document snapshots, inspect unified diffs, and extract action items with owners and deadlines (plus risk markers) inside QwenPaw.",
   "description_i18n": {
