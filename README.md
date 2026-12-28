@@ -8,6 +8,8 @@
 - 第三方依赖：**0**（仅使用 Python 标准库）
 - 数据范围：仅当前 QwenPaw 工作区的插件存储，不访问网络、不读写任意用户文件路径
 
+> 本仓库对应 QwenPaw Plugin & Agent Card Challenge 的参赛材料索引见 [SUBMISSION.md](SUBMISSION.md)。
+
 ## 解决什么问题
 
 团队和个人在 QwenPaw 中反复修改会议纪要、发布计划、技术方案时，常见问题是：
