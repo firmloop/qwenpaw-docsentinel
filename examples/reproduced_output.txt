@@ -1,0 +1,80 @@
+========================================================================
+CASE 1 — Versioned snapshots and history discovery
+========================================================================
+## Snapshot saved: v1
+
+- **Document**: 项目周会纪要.md
+- **Created (UTC)**: 2026-12-28T11:30:25Z
+- **Size**: 6 lines · 57 characters
+- **SHA-256**: `4dd3aec7d035e1e5f2da5119f1e17ec24a130b1623a5b531cb66420cc5e61a04`
+- **Note**: 会前初稿
+- **Total snapshots**: 1
+
+## Snapshot saved: v2
+
+- **Document**: 项目周会纪要.md
+- **Created (UTC)**: 2026-12-28T11:30:25Z
+- **Size**: 8 lines · 130 characters
+- **SHA-256**: `faa50daeb9a9a956f033984b02a22c0d7c0d944d304102df966ec518f9818078`
+- **Note**: 会后更新
+- **Total snapshots**: 2
+
+## DocSentinel library
+
+| Document | Latest | Snapshots | Updated (UTC) | Latest note |
+|---|---|---:|---|---|
+| 项目周会纪要.md | v2 | 2 | 2026-12-28T11:30:25Z | 会后更新 |
+
+## 项目周会纪要.md — snapshots
+
+- **Latest**: v2
+- **Total snapshots**: 2
+
+| Version | Created (UTC) | Lines | Chars | SHA-256 | Note |
+|---|---|---:|---:|---|---|
+| v2 | 2026-12-28T11:30:25Z | 8 | 130 | `faa50dae` | 会后更新 |
+| v1 | 2026-12-28T11:30:25Z | 6 | 57 | `4dd3aec7` | 会前初稿 |
+
+========================================================================
+CASE 2 — Review an unsaved draft against the latest snapshot
+========================================================================
+## Diff: 项目周会纪要.md — v2 → current draft
+
+- **Result**: changed
+- **Changed lines**: +2 / -0
+- **Similarity**: 88.9%
+- **Size**: 8 → 10 lines
+
+```diff
+--- v2
++++ current draft
+@@ -7,2 +7,4 @@
+ TODO: 补充回滚步骤 @王五 截止: 2027-01-04
+ 待确认: 灰度范围 @张敏
++风险: 供应商交付可能延迟 负责人: 赵六 截止: 2027-01-08
++下一步: 与供应商确认交付时间 @赵六
+```
+
+========================================================================
+CASE 3 — Scan checkboxes, TODO markers, sections, and risks
+========================================================================
+## Action scan: document '项目周会纪要.md' (v2)
+
+- **Open checkboxes**: 1
+- **Completed checkboxes**: 2
+- **Keyword findings**: 2
+- **Owners / deadlines found**: 4 / 2
+
+### Open checkboxes (1)
+
+- **L6** [ ] [section: 发布计划] 补充回滚步骤 负责人: 王五 截止: 2027-01-04 — owner: 王五; due: 2027-01-04
+
+### Completed checkboxes (2)
+
+- **L4** [x] [section: 发布计划] 完成接口联调 @李四 — owner: 李四
+- **L5** [x] [section: 发布计划] 确认发布窗口
+
+### Keyword findings (2)
+
+- **L7** `TODO` [section: 发布计划] TODO: 补充回滚步骤 @王五 截止: 2027-01-04 — owner: 王五; due: 2027-01-04
+- **L8** `待确认` [section: 发布计划] 待确认: 灰度范围 @张敏 — owner: 张敏

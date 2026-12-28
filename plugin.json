@@ -1,0 +1,37 @@
+{
+  "id": "docsentinel",
+  "name": "DocSentinel",
+  "version": "1.0.0",
+  "description": "Track document snapshots, inspect unified diffs, and extract action items with owners and deadlines (plus risk markers) inside QwenPaw.",
+  "description_i18n": {
+    "zh-CN": "在 QwenPaw 中保存文档版本快照、查看可读的统一差异，并提取带负责人和截止时间的待办事项与风险标记。",
+    "en-US": "Track document snapshots, inspect unified diffs, and extract action items with owners and deadlines (plus risk markers) inside QwenPaw."
+  },
+  "author": "firmloop",
+  "qwenpaw_version": {
+    "min": "2.3.1"
+  },
+  "entry": {
+    "backend": "main.py"
+  },
+  "sdk": {
+    "version": "1.0.0",
+    "capabilities": [
+      "tools",
+      "storage",
+      "logging"
+    ]
+  },
+  "meta": {
+    "category": "productivity",
+    "tags": [
+      "documents",
+      "diff",
+      "versioning",
+      "todo",
+      "owners",
+      "deadlines",
+      "markdown"
+    ]
+  }
+}
